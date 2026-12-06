@@ -1,0 +1,28 @@
+{
+  "recordings": {
+    "dog_and_siren": [
+      ["100795-3-0-0.wav", "dog_bark"],
+      ["159742-8-0-3.wav", "siren"],
+      [null, null]
+    ],
+    "music_and_horn": [
+      ["203424-9-0-26.wav", "street_music"],
+      [null, null],
+      ["24076-1-0-0.wav", "car_horn"]
+    ]
+  },
+  "cases": [
+    {"id": "dog-interval", "recording": "dog_and_siren", "question": "Что слышно в первые четыре секунды?", "interval": [0, 4], "reference_answer": "Лай собаки в окне 0–4 с."},
+    {"id": "siren-short-interval", "recording": "dog_and_siren", "question": "Что звучит с 4-й по 6-ю секунду?", "interval": [4, 6], "reference_answer": "Сирена в окне 4–6 с."},
+    {"id": "silence-at-end", "recording": "dog_and_siren", "question": "Проверь последние четыре секунды. Что там слышно?", "interval": [8, 12], "reference_answer": "Тишина в окне 8–12 с."},
+    {"id": "find-siren", "recording": "dog_and_siren", "question": "В каком месте записи стоит послушать сирену?", "reference_answer": "Сирена обнаружена в окне 4–8 с."},
+    {"id": "find-absent-horn", "recording": "dog_and_siren", "question": "Есть ли в этой записи автомобильный гудок?", "reference_answer": "Автомобильный гудок по результатам проверки не обнаружен."},
+    {"id": "list-dog-and-siren", "recording": "dog_and_siren", "question": "Перечисли звуки по порядку и укажи интервалы.", "reference_answer": "Лай 0–4 с, сирена 4–8 с, тишина 8–12 с."},
+    {"id": "music-interval", "recording": "music_and_horn", "question": "Послушай только участок 0–4 с. Что это за звук?", "interval": [0, 4], "reference_answer": "Уличная музыка в окне 0–4 с."},
+    {"id": "silence-in-the-middle", "recording": "music_and_horn", "question": "Что слышно между 4-й и 8-й секундами?", "interval": [4, 8], "reference_answer": "Тишина в окне 4–8 с."},
+    {"id": "horn-interval", "recording": "music_and_horn", "question": "Разбери отрезок с 8-й по 12-ю секунду.", "interval": [8, 12], "reference_answer": "В окне 8–12 с есть автомобильный гудок."},
+    {"id": "find-music", "recording": "music_and_horn", "question": "Где в записи обнаружена уличная музыка?", "reference_answer": "Уличная музыка обнаружена в окне 0–4 с."},
+    {"id": "find-absent-siren", "recording": "music_and_horn", "question": "Получилось найти сирену в этой записи?", "reference_answer": "Сирена по результатам проверки не обнаружена."},
+    {"id": "list-music-and-horn", "recording": "music_and_horn", "question": "Какие звуки есть во всей записи и в каком порядке?", "reference_answer": "Уличная музыка 0–4 с, тишина 4–8 с, гудок 8–12 с."}
+  ]
+}

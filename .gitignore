@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+*.wav
+*.pem
+*.crt
+*.key
+/demo/
+/data/
+/training/
